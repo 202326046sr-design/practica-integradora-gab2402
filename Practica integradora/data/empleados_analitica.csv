@@ -1,0 +1,43 @@
+id_empleado,edad,departamento,ciudad,salario,experiencia,satisfaccion,fecha_ingreso
+EMP-0001,28,Tecnologia,Madrid,42000,4.5,8.2,2021-03-15
+EMP-0002,35,Ventas,Barcelona,38500,8.0,7.1,2018-07-01
+EMP-0003,42,Finanzas,Madrid,55000,15.0,8.9,2014-11-20
+EMP-0004,24,Marketing,Valencia,29000,1.5,6.5,2023-02-10
+EMP-0005,31,Recursos Humanos,Sevilla,34000,6.0,7.8,2020-05-12
+EMP-0006,29,tecnologia,madrid,44000,5.0,8.5,2021-01-18
+EMP-0007,48,Operaciones,Bilbao,49000,20.0,6.8,2010-09-05
+EMP-0008,26,Ventas,Barcelona,31000,2.0,5.9,2022-08-22
+EMP-0009,39,Tecnologia,Valencia,58000,12.0,9.1,2016-04-14
+EMP-0010,53,Finanzas,Madrid,67000,25.0,8.0,2008-01-30
+EMP-0003,42,Finanzas,Madrid,55000,15.0,8.9,2014-11-20
+EMP-0011,,Marketing,Sevilla,31500,3.5,7.4,2021-09-11
+EMP-0012,33,Ventas,BARCELONA,39000,7.5,,2019-03-25
+EMP-0013,15,Tecnologia,Madrid,41000,4.0,8.0,2021-06-01
+EMP-0014,45,Operaciones,Bilbao,-15000,18.0,6.2,2012-10-15
+EMP-0015,37,Recursos Humanos,Valencia,36500,-3.0,7.9,2018-11-03
+EMP-0016,29,Tecnologia,Madrid,285000,5.5,8.7,2020-12-01
+EMP-0017,41,Ventas,Sevilla,,11.0,6.9,2017-05-19
+EMP-0018,34,,Barcelona,40000,8.0,7.5,2019-08-14
+EMP-0019,27,Marketing,,30500,3.0,8.1,2022-01-10
+EMP-0020,50,Finanzas,Bilbao,62000,22.0,14.5,2009-04-22
+EMP-0021,30,Tecnologia,Valencia,45500,6.5,8.4,15/06/2020
+EMP-0022,36,Operaciones,Madrid,43000,9.0,7.0,fecha_invalida
+EMP-0023,23,Ventas,Barcelona,27500,0.5,6.4,2024-01-15
+EMP-0024,44,Tecnologia,Sevilla,61000,16.0,9.3,2013-07-08
+EMP-0025,38,Marketing,Madrid,37500,10.0,7.6,2017-09-30
+EMP-0026,32,Finanzas,Barcelona,47000,7.0,8.1,2019-11-12
+EMP-0027,29,Recursos Humanos,Bilbao,33500,4.5,7.2,2021-04-05
+EMP-0028,46,Operaciones,Valencia,51000,19.0,6.7,2011-02-18
+EMP-0029,35,Tecnologia,Madrid,49500,8.5,8.8,2018-10-29
+EMP-0030,40,Ventas,Sevilla,41500,12.5,7.3,2016-06-17
+EMP-0010,53,Finanzas,Madrid,67000,25.0,8.0,2008-01-30
+EMP-0031,25,Marketing,Barcelona,29500,1.0,6.8,2023-05-20
+EMP-0032,58,Operaciones,Madrid,54000,30.0,7.9,2005-03-11
+EMP-0033,31,Tecnologia,Bilbao,46000,6.0,8.6,2020-09-14
+EMP-0034,99,Ventas,Valencia,38000,9.0,7.0,2018-02-28
+EMP-0035,34,Finanzas,Sevilla,48500,8.0,8.3,2019-06-10
+EMP-0036,28,Recursos Humanos,Madrid,33000,3.5,7.7,2022-03-01
+EMP-0037,43,Tecnologia,Barcelona,63500,15.5,9.0,2014-08-19
+EMP-0038,39,Operaciones,Sevilla,44500,11.5,6.5,2016-12-05
+EMP-0039,26,Ventas,Madrid,32000,2.5,7.1,2022-10-10
+EMP-0040,47,Finanzas,Valencia,59500,21.0,8.4,2010-11-23

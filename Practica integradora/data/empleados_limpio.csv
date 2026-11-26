@@ -1,0 +1,41 @@
+id_empleado,edad,departamento,ciudad,salario,experiencia,satisfaccion,fecha_ingreso,rango_edad,salario_por_anio_exp,alta_satisfaccion
+EMP-0001,28,Tecnologia,Madrid,42000.0,4.5,8.2,2021-03-15,18-29 (Joven),7636.36,1
+EMP-0002,35,Ventas,Barcelona,38500.0,8.0,7.1,2018-01-07,30-39 (Adulto Joven),4277.78,0
+EMP-0003,42,Finanzas,Madrid,55000.0,15.0,8.9,2014-11-20,40-49 (Consolidado),3437.5,1
+EMP-0004,24,Marketing,Valencia,29000.0,1.5,6.5,2023-10-02,18-29 (Joven),11600.0,0
+EMP-0005,31,Recursos Humanos,Sevilla,34000.0,6.0,7.8,2020-12-05,30-39 (Adulto Joven),4857.14,1
+EMP-0006,29,Tecnologia,Madrid,44000.0,5.0,8.5,2021-01-18,18-29 (Joven),7333.33,1
+EMP-0007,48,Operaciones,Bilbao,49000.0,20.0,6.8,2010-05-09,40-49 (Consolidado),2333.33,0
+EMP-0008,26,Ventas,Barcelona,31000.0,2.0,5.9,2022-08-22,18-29 (Joven),10333.33,0
+EMP-0009,39,Tecnologia,Valencia,58000.0,12.0,9.1,2016-04-14,30-39 (Adulto Joven),4461.54,1
+EMP-0010,53,Finanzas,Madrid,67000.0,25.0,8.0,2008-01-30,50+ (Senior),2576.92,1
+EMP-0011,35,Marketing,Sevilla,31500.0,3.5,7.4,2021-11-09,30-39 (Adulto Joven),7000.0,0
+EMP-0012,33,Ventas,Barcelona,39000.0,7.5,7.75,2019-03-25,30-39 (Adulto Joven),4588.24,1
+EMP-0013,35,Tecnologia,Madrid,41000.0,4.0,8.0,2021-01-06,30-39 (Adulto Joven),8200.0,1
+EMP-0014,45,Operaciones,Bilbao,42500.0,18.0,6.2,2012-10-15,40-49 (Consolidado),2236.84,0
+EMP-0015,37,Recursos Humanos,Valencia,36500.0,8.0,7.9,2018-03-11,30-39 (Adulto Joven),4055.56,1
+EMP-0016,29,Tecnologia,Madrid,70875.0,5.5,8.7,2020-01-12,18-29 (Joven),10903.85,1
+EMP-0017,41,Ventas,Sevilla,42500.0,11.0,6.9,2017-05-19,40-49 (Consolidado),3541.67,0
+EMP-0018,34,No Especificado,Barcelona,40000.0,8.0,7.5,2019-08-14,30-39 (Adulto Joven),4444.44,1
+EMP-0019,27,Marketing,No Especificado,30500.0,3.0,8.1,2022-10-01,18-29 (Joven),7625.0,1
+EMP-0020,50,Finanzas,Bilbao,62000.0,22.0,7.75,2009-04-22,50+ (Senior),2695.65,1
+EMP-0021,30,Tecnologia,Valencia,45500.0,6.5,8.4,2020-06-15,30-39 (Adulto Joven),6066.67,1
+EMP-0022,36,Operaciones,Madrid,43000.0,9.0,7.0,,30-39 (Adulto Joven),4300.0,0
+EMP-0023,23,Ventas,Barcelona,27500.0,0.5,6.4,2024-01-15,18-29 (Joven),18333.33,0
+EMP-0024,44,Tecnologia,Sevilla,61000.0,16.0,9.3,2013-08-07,40-49 (Consolidado),3588.24,1
+EMP-0025,38,Marketing,Madrid,37500.0,10.0,7.6,2017-09-30,30-39 (Adulto Joven),3409.09,1
+EMP-0026,32,Finanzas,Barcelona,47000.0,7.0,8.1,2019-12-11,30-39 (Adulto Joven),5875.0,1
+EMP-0027,29,Recursos Humanos,Bilbao,33500.0,4.5,7.2,2021-05-04,18-29 (Joven),6090.91,0
+EMP-0028,46,Operaciones,Valencia,51000.0,19.0,6.7,2011-02-18,40-49 (Consolidado),2550.0,0
+EMP-0029,35,Tecnologia,Madrid,49500.0,8.5,8.8,2018-10-29,30-39 (Adulto Joven),5210.53,1
+EMP-0030,40,Ventas,Sevilla,41500.0,12.5,7.3,2016-06-17,40-49 (Consolidado),3074.07,0
+EMP-0031,25,Marketing,Barcelona,29500.0,1.0,6.8,2023-05-20,18-29 (Joven),14750.0,0
+EMP-0032,58,Operaciones,Madrid,54000.0,30.0,7.9,2005-11-03,50+ (Senior),1741.94,1
+EMP-0033,31,Tecnologia,Bilbao,46000.0,6.0,8.6,2020-09-14,30-39 (Adulto Joven),6571.43,1
+EMP-0034,35,Ventas,Valencia,38000.0,9.0,7.0,2018-02-28,30-39 (Adulto Joven),3800.0,0
+EMP-0035,34,Finanzas,Sevilla,48500.0,8.0,8.3,2019-10-06,30-39 (Adulto Joven),5388.89,1
+EMP-0036,28,Recursos Humanos,Madrid,33000.0,3.5,7.7,2022-01-03,18-29 (Joven),7333.33,1
+EMP-0037,43,Tecnologia,Barcelona,63500.0,15.5,9.0,2014-08-19,40-49 (Consolidado),3848.48,1
+EMP-0038,39,Operaciones,Sevilla,44500.0,11.5,6.5,2016-05-12,30-39 (Adulto Joven),3560.0,0
+EMP-0039,26,Ventas,Madrid,32000.0,2.5,7.1,2022-10-10,18-29 (Joven),9142.86,0
+EMP-0040,47,Finanzas,Valencia,59500.0,21.0,8.4,2010-11-23,40-49 (Consolidado),2704.55,1
